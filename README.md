@@ -48,6 +48,8 @@ Shares are of everyone who works in the city centre, including those who worked 
 | [`data/flows.csv`](data/flows.csv) | The particle flows: from a ring point to an SA2, by way of travel and year, each SA2's count split evenly over its ring |
 | [`data/summary.json`](data/summary.json) | Every number on the page, per city and year |
 | [`data/geometry/sa3_centres_2021.geojson`](data/geometry/sa3_centres_2021.geojson) | The eight city-centre SA3 outlines |
+| [`data/geometry/city_centres.topojson`](data/geometry/city_centres.topojson) | The same outlines as TopoJSON for the Power BI Shape Map, keyed by SA3 code |
+| [`powerbi/README.md`](powerbi/README.md) | Loading the counts and the outlines into Power BI, with the measures |
 | [`visuals/`](visuals/) | The stills, the chart and the report image |
 
 ## Read it carefully
