@@ -1,0 +1,936 @@
+{
+"2016": {
+"117031335": {
+"name": "Redfern - Chippendale",
+"city": "sydney",
+"lat": -33.89226,
+"lng": 151.20163
+},
+"117031332": {
+"name": "Newtown - Camperdown - Darlington",
+"city": "sydney",
+"lat": -33.8938,
+"lng": 151.18225
+},
+"117031337": {
+"name": "Sydney - Haymarket - The Rocks",
+"city": "sydney",
+"lat": -33.86834,
+"lng": 151.20812
+},
+"117031331": {
+"name": "Glebe - Forest Lodge",
+"city": "sydney",
+"lat": -33.8792,
+"lng": 151.18477
+},
+"117031338": {
+"name": "Waterloo - Beaconsfield",
+"city": "sydney",
+"lat": -33.90925,
+"lng": 151.20666
+},
+"117031329": {
+"name": "Darlinghurst",
+"city": "sydney",
+"lat": -33.87791,
+"lng": 151.21944
+},
+"117031334": {
+"name": "Pyrmont - Ultimo",
+"city": "sydney",
+"lat": -33.87322,
+"lng": 151.19519
+},
+"117031333": {
+"name": "Potts Point - Woolloomooloo",
+"city": "sydney",
+"lat": -33.87013,
+"lng": 151.22408
+},
+"117031336": {
+"name": "Surry Hills",
+"city": "sydney",
+"lat": -33.88562,
+"lng": 151.21198
+},
+"117031330": {
+"name": "Erskineville - Alexandria",
+"city": "sydney",
+"lat": -33.90849,
+"lng": 151.19146
+},
+"206041120": {
+"name": "Flemington Racecourse",
+"city": "melbourne",
+"lat": -37.788,
+"lng": 144.91258
+},
+"206041125": {
+"name": "South Yarra - West",
+"city": "melbourne",
+"lat": -37.83944,
+"lng": 144.98187
+},
+"206041127": {
+"name": "West Melbourne",
+"city": "melbourne",
+"lat": -37.81012,
+"lng": 144.92204
+},
+"206041126": {
+"name": "Southbank",
+"city": "melbourne",
+"lat": -37.82635,
+"lng": 144.96748
+},
+"206041118": {
+"name": "Docklands",
+"city": "melbourne",
+"lat": -37.81796,
+"lng": 144.94328
+},
+"206041124": {
+"name": "Parkville",
+"city": "melbourne",
+"lat": -37.7871,
+"lng": 144.95153
+},
+"206041122": {
+"name": "Melbourne",
+"city": "melbourne",
+"lat": -37.81362,
+"lng": 144.96256
+},
+"206041117": {
+"name": "Carlton",
+"city": "melbourne",
+"lat": -37.80051,
+"lng": 144.9678
+},
+"206041123": {
+"name": "North Melbourne",
+"city": "melbourne",
+"lat": -37.80119,
+"lng": 144.9463
+},
+"206041121": {
+"name": "Kensington (Vic.)",
+"city": "melbourne",
+"lat": -37.79433,
+"lng": 144.92707
+},
+"206041119": {
+"name": "East Melbourne",
+"city": "melbourne",
+"lat": -37.81715,
+"lng": 144.98148
+},
+"305011111": {
+"name": "Spring Hill",
+"city": "brisbane",
+"lat": -27.45946,
+"lng": 153.02461
+},
+"305011107": {
+"name": "Highgate Hill",
+"city": "brisbane",
+"lat": -27.48754,
+"lng": 153.01749
+},
+"305011108": {
+"name": "Kangaroo Point",
+"city": "brisbane",
+"lat": -27.47667,
+"lng": 153.03674
+},
+"305011105": {
+"name": "Brisbane City",
+"city": "brisbane",
+"lat": -27.46833,
+"lng": 153.02307
+},
+"305011112": {
+"name": "West End",
+"city": "brisbane",
+"lat": -27.4834,
+"lng": 153.00587
+},
+"305011106": {
+"name": "Fortitude Valley",
+"city": "brisbane",
+"lat": -27.45634,
+"lng": 153.03532
+},
+"305011110": {
+"name": "South Brisbane",
+"city": "brisbane",
+"lat": -27.47908,
+"lng": 153.01989
+},
+"305011109": {
+"name": "New Farm",
+"city": "brisbane",
+"lat": -27.46643,
+"lng": 153.04565
+},
+"401011001": {
+"name": "Adelaide",
+"city": "adelaide",
+"lat": -34.92856,
+"lng": 138.60065
+},
+"401011002": {
+"name": "North Adelaide",
+"city": "adelaide",
+"lat": -34.90844,
+"lng": 138.59534
+},
+"503021041": {
+"name": "Perth City",
+"city": "perth",
+"lat": -31.95052,
+"lng": 115.86301
+},
+"503021037": {
+"name": "Kings Park (WA)",
+"city": "perth",
+"lat": -31.96252,
+"lng": 115.83167
+},
+"503021038": {
+"name": "Mount Hawthorn - Leederville",
+"city": "perth",
+"lat": -31.92445,
+"lng": 115.83735
+},
+"503021042": {
+"name": "Subiaco - Shenton Park",
+"city": "perth",
+"lat": -31.95234,
+"lng": 115.81351
+},
+"503021040": {
+"name": "North Perth",
+"city": "perth",
+"lat": -31.92698,
+"lng": 115.853
+},
+"503021039": {
+"name": "Mount Lawley - Inglewood",
+"city": "perth",
+"lat": -31.9245,
+"lng": 115.87667
+},
+"503021043": {
+"name": "Wembley - West Leederville - Glendalough",
+"city": "perth",
+"lat": -31.93283,
+"lng": 115.82172
+},
+"601051028": {
+"name": "Lenah Valley - Mount Stuart",
+"city": "hobart",
+"lat": -42.87153,
+"lng": 147.27792
+},
+"601051029": {
+"name": "Mount Nelson - Dynnyrne",
+"city": "hobart",
+"lat": -42.91695,
+"lng": 147.32044
+},
+"601051033": {
+"name": "West Hobart",
+"city": "hobart",
+"lat": -42.88433,
+"lng": 147.30555
+},
+"601051030": {
+"name": "New Town",
+"city": "hobart",
+"lat": -42.85618,
+"lng": 147.30849
+},
+"601051031": {
+"name": "Sandy Bay",
+"city": "hobart",
+"lat": -42.91215,
+"lng": 147.34079
+},
+"601051027": {
+"name": "Hobart",
+"city": "hobart",
+"lat": -42.8751,
+"lng": 147.32574
+},
+"601051032": {
+"name": "South Hobart - Fern Tree",
+"city": "hobart",
+"lat": -42.91592,
+"lng": 147.27931
+},
+"701011009": {
+"name": "Woolner - Bayview - Winnellie",
+"city": "darwin",
+"lat": -12.43181,
+"lng": 130.87529
+},
+"701011005": {
+"name": "Larrakeyah",
+"city": "darwin",
+"lat": -12.45521,
+"lng": 130.82566
+},
+"701011002": {
+"name": "Darwin City",
+"city": "darwin",
+"lat": -12.46187,
+"lng": 130.84373
+},
+"701011008": {
+"name": "Stuart Park",
+"city": "darwin",
+"lat": -12.44679,
+"lng": 130.84524
+},
+"701011001": {
+"name": "Darwin Airport",
+"city": "darwin",
+"lat": -12.41173,
+"lng": 130.88212
+},
+"701011007": {
+"name": "Parap",
+"city": "darwin",
+"lat": -12.43263,
+"lng": 130.84498
+},
+"701011003": {
+"name": "East Point",
+"city": "darwin",
+"lat": -12.41159,
+"lng": 130.83004
+},
+"701011006": {
+"name": "Ludmilla - The Narrows",
+"city": "darwin",
+"lat": -12.41672,
+"lng": 130.85264
+},
+"701011004": {
+"name": "Fannie Bay - The Gardens",
+"city": "darwin",
+"lat": -12.4352,
+"lng": 130.83745
+},
+"801051058": {
+"name": "O'Connor (ACT)",
+"city": "canberra",
+"lat": -35.25644,
+"lng": 149.11248
+},
+"801051127": {
+"name": "Reid",
+"city": "canberra",
+"lat": -35.28245,
+"lng": 149.14107
+},
+"801051054": {
+"name": "Dickson",
+"city": "canberra",
+"lat": -35.25281,
+"lng": 149.14174
+},
+"801051055": {
+"name": "Downer",
+"city": "canberra",
+"lat": -35.24395,
+"lng": 149.14354
+},
+"801051123": {
+"name": "Black Mountain",
+"city": "canberra",
+"lat": -35.27465,
+"lng": 149.09616
+},
+"801051057": {
+"name": "Lyneham",
+"city": "canberra",
+"lat": -35.23979,
+"lng": 149.13074
+},
+"801051060": {
+"name": "Turner",
+"city": "canberra",
+"lat": -35.26883,
+"lng": 149.12466
+},
+"801051050": {
+"name": "Ainslie",
+"city": "canberra",
+"lat": -35.26225,
+"lng": 149.14785
+},
+"801051053": {
+"name": "Civic",
+"city": "canberra",
+"lat": -35.28127,
+"lng": 149.12916
+},
+"801051125": {
+"name": "Duntroon",
+"city": "canberra",
+"lat": -35.29809,
+"lng": 149.16521
+},
+"801051124": {
+"name": "Campbell",
+"city": "canberra",
+"lat": -35.28618,
+"lng": 149.15281
+},
+"801051128": {
+"name": "Russell",
+"city": "canberra",
+"lat": -35.29798,
+"lng": 149.15021
+},
+"801051049": {
+"name": "Acton",
+"city": "canberra",
+"lat": -35.28135,
+"lng": 149.11505
+},
+"801051056": {
+"name": "Hackett",
+"city": "canberra",
+"lat": -35.24948,
+"lng": 149.16352
+},
+"801051061": {
+"name": "Watson",
+"city": "canberra",
+"lat": -35.23474,
+"lng": 149.15944
+},
+"801051051": {
+"name": "Braddon",
+"city": "canberra",
+"lat": -35.27081,
+"lng": 149.13568
+},
+"801051126": {
+"name": "Parkes (ACT) - North",
+"city": "canberra",
+"lat": -35.29329,
+"lng": 149.13982
+}
+},
+"2021": {
+"117031329": {
+"name": "Darlinghurst",
+"city": "sydney",
+"lat": -33.87791,
+"lng": 151.21944
+},
+"117031330": {
+"name": "Erskineville - Alexandria",
+"city": "sydney",
+"lat": -33.90849,
+"lng": 151.19146
+},
+"117031331": {
+"name": "Glebe - Forest Lodge",
+"city": "sydney",
+"lat": -33.8792,
+"lng": 151.18477
+},
+"117031333": {
+"name": "Potts Point - Woolloomooloo",
+"city": "sydney",
+"lat": -33.8701,
+"lng": 151.22409
+},
+"117031336": {
+"name": "Surry Hills",
+"city": "sydney",
+"lat": -33.88562,
+"lng": 151.21198
+},
+"117031638": {
+"name": "Camperdown - Darlington",
+"city": "sydney",
+"lat": -33.8893,
+"lng": 151.18475
+},
+"117031639": {
+"name": "Chippendale",
+"city": "sydney",
+"lat": -33.88637,
+"lng": 151.19964
+},
+"117031640": {
+"name": "Newtown (NSW)",
+"city": "sydney",
+"lat": -33.8987,
+"lng": 151.17952
+},
+"117031641": {
+"name": "Pyrmont",
+"city": "sydney",
+"lat": -33.86902,
+"lng": 151.19352
+},
+"117031642": {
+"name": "Redfern",
+"city": "sydney",
+"lat": -33.89387,
+"lng": 151.20217
+},
+"117031643": {
+"name": "Rosebery - Beaconsfield",
+"city": "sydney",
+"lat": -33.91659,
+"lng": 151.20534
+},
+"117031644": {
+"name": "Sydney (North) - Millers Point",
+"city": "sydney",
+"lat": -33.86501,
+"lng": 151.20945
+},
+"117031645": {
+"name": "Sydney (South) - Haymarket",
+"city": "sydney",
+"lat": -33.87801,
+"lng": 151.20425
+},
+"117031646": {
+"name": "Ultimo",
+"city": "sydney",
+"lat": -33.88025,
+"lng": 151.19795
+},
+"117031647": {
+"name": "Waterloo",
+"city": "sydney",
+"lat": -33.89988,
+"lng": 151.20722
+},
+"117031648": {
+"name": "Zetland",
+"city": "sydney",
+"lat": -33.90747,
+"lng": 151.20857
+},
+"206041117": {
+"name": "Carlton",
+"city": "melbourne",
+"lat": -37.80051,
+"lng": 144.9678
+},
+"206041118": {
+"name": "Docklands",
+"city": "melbourne",
+"lat": -37.81796,
+"lng": 144.94328
+},
+"206041119": {
+"name": "East Melbourne",
+"city": "melbourne",
+"lat": -37.81715,
+"lng": 144.98148
+},
+"206041120": {
+"name": "Flemington Racecourse",
+"city": "melbourne",
+"lat": -37.788,
+"lng": 144.91258
+},
+"206041121": {
+"name": "Kensington (Vic.)",
+"city": "melbourne",
+"lat": -37.79433,
+"lng": 144.92707
+},
+"206041124": {
+"name": "Parkville",
+"city": "melbourne",
+"lat": -37.7871,
+"lng": 144.95153
+},
+"206041125": {
+"name": "South Yarra - West",
+"city": "melbourne",
+"lat": -37.83944,
+"lng": 144.98187
+},
+"206041127": {
+"name": "West Melbourne - Industrial",
+"city": "melbourne",
+"lat": -37.81012,
+"lng": 144.92204
+},
+"206041503": {
+"name": "Melbourne CBD - East",
+"city": "melbourne",
+"lat": -37.8128,
+"lng": 144.96859
+},
+"206041504": {
+"name": "Melbourne CBD - North",
+"city": "melbourne",
+"lat": -37.8092,
+"lng": 144.96088
+},
+"206041505": {
+"name": "Melbourne CBD - West",
+"city": "melbourne",
+"lat": -37.81675,
+"lng": 144.9587
+},
+"206041506": {
+"name": "North Melbourne",
+"city": "melbourne",
+"lat": -37.79867,
+"lng": 144.94512
+},
+"206041507": {
+"name": "Royal Botanic Gardens Victoria",
+"city": "melbourne",
+"lat": -37.82776,
+"lng": 144.9767
+},
+"206041508": {
+"name": "Southbank (West) - South Wharf",
+"city": "melbourne",
+"lat": -37.82424,
+"lng": 144.95636
+},
+"206041509": {
+"name": "Southbank - East",
+"city": "melbourne",
+"lat": -37.82637,
+"lng": 144.96611
+},
+"206041510": {
+"name": "West Melbourne - Residential",
+"city": "melbourne",
+"lat": -37.80859,
+"lng": 144.94976
+},
+"305011105": {
+"name": "Brisbane City",
+"city": "brisbane",
+"lat": -27.46833,
+"lng": 153.02307
+},
+"305011106": {
+"name": "Fortitude Valley",
+"city": "brisbane",
+"lat": -27.45634,
+"lng": 153.03532
+},
+"305011107": {
+"name": "Highgate Hill",
+"city": "brisbane",
+"lat": -27.48754,
+"lng": 153.01749
+},
+"305011108": {
+"name": "Kangaroo Point",
+"city": "brisbane",
+"lat": -27.47667,
+"lng": 153.03674
+},
+"305011109": {
+"name": "New Farm",
+"city": "brisbane",
+"lat": -27.46643,
+"lng": 153.04565
+},
+"305011110": {
+"name": "South Brisbane",
+"city": "brisbane",
+"lat": -27.47908,
+"lng": 153.01989
+},
+"305011111": {
+"name": "Spring Hill",
+"city": "brisbane",
+"lat": -27.45946,
+"lng": 153.02461
+},
+"305011112": {
+"name": "West End",
+"city": "brisbane",
+"lat": -27.4834,
+"lng": 153.00587
+},
+"401011001": {
+"name": "Adelaide",
+"city": "adelaide",
+"lat": -34.92856,
+"lng": 138.60065
+},
+"401011002": {
+"name": "North Adelaide",
+"city": "adelaide",
+"lat": -34.90844,
+"lng": 138.59534
+},
+"503021037": {
+"name": "Kings Park (WA)",
+"city": "perth",
+"lat": -31.96252,
+"lng": 115.83167
+},
+"503021038": {
+"name": "Mount Hawthorn - Leederville",
+"city": "perth",
+"lat": -31.92445,
+"lng": 115.83735
+},
+"503021039": {
+"name": "Mount Lawley - Inglewood",
+"city": "perth",
+"lat": -31.9245,
+"lng": 115.87667
+},
+"503021040": {
+"name": "North Perth",
+"city": "perth",
+"lat": -31.92698,
+"lng": 115.853
+},
+"503021042": {
+"name": "Subiaco - Shenton Park",
+"city": "perth",
+"lat": -31.95234,
+"lng": 115.81351
+},
+"503021043": {
+"name": "Wembley - West Leederville - Glendalough",
+"city": "perth",
+"lat": -31.93283,
+"lng": 115.82172
+},
+"503021295": {
+"name": "East Perth",
+"city": "perth",
+"lat": -31.95629,
+"lng": 115.87668
+},
+"503021296": {
+"name": "Perth (North) - Highgate",
+"city": "perth",
+"lat": -31.94189,
+"lng": 115.86257
+},
+"503021297": {
+"name": "Perth (West) - Northbridge",
+"city": "perth",
+"lat": -31.95184,
+"lng": 115.85302
+},
+"601051027": {
+"name": "Hobart",
+"city": "hobart",
+"lat": -42.8751,
+"lng": 147.32574
+},
+"601051028": {
+"name": "Lenah Valley - Mount Stuart",
+"city": "hobart",
+"lat": -42.87155,
+"lng": 147.27793
+},
+"601051029": {
+"name": "Mount Nelson - Dynnyrne",
+"city": "hobart",
+"lat": -42.91695,
+"lng": 147.32044
+},
+"601051030": {
+"name": "New Town",
+"city": "hobart",
+"lat": -42.85617,
+"lng": 147.3085
+},
+"601051031": {
+"name": "Sandy Bay",
+"city": "hobart",
+"lat": -42.91215,
+"lng": 147.34079
+},
+"601051032": {
+"name": "South Hobart - Fern Tree",
+"city": "hobart",
+"lat": -42.91592,
+"lng": 147.27931
+},
+"601051033": {
+"name": "West Hobart",
+"city": "hobart",
+"lat": -42.88433,
+"lng": 147.30555
+},
+"701011005": {
+"name": "Larrakeyah",
+"city": "darwin",
+"lat": -12.45521,
+"lng": 130.82566
+},
+"701011006": {
+"name": "Ludmilla - The Narrows",
+"city": "darwin",
+"lat": -12.41672,
+"lng": 130.85264
+},
+"701011007": {
+"name": "Parap",
+"city": "darwin",
+"lat": -12.43263,
+"lng": 130.84498
+},
+"701011008": {
+"name": "Stuart Park",
+"city": "darwin",
+"lat": -12.44685,
+"lng": 130.8453
+},
+"701011009": {
+"name": "Woolner - Bayview - Winnellie",
+"city": "darwin",
+"lat": -12.43181,
+"lng": 130.87529
+},
+"701011004": {
+"name": "Fannie Bay - The Gardens",
+"city": "darwin",
+"lat": -12.4352,
+"lng": 130.83745
+},
+"701011001": {
+"name": "Darwin Airport",
+"city": "darwin",
+"lat": -12.41173,
+"lng": 130.88212
+},
+"701011002": {
+"name": "Darwin City",
+"city": "darwin",
+"lat": -12.46187,
+"lng": 130.84373
+},
+"701011003": {
+"name": "East Point",
+"city": "darwin",
+"lat": -12.41159,
+"lng": 130.83004
+},
+"801051049": {
+"name": "Acton",
+"city": "canberra",
+"lat": -35.28135,
+"lng": 149.11505
+},
+"801051050": {
+"name": "Ainslie",
+"city": "canberra",
+"lat": -35.26225,
+"lng": 149.14785
+},
+"801051051": {
+"name": "Braddon",
+"city": "canberra",
+"lat": -35.27081,
+"lng": 149.13568
+},
+"801051053": {
+"name": "Civic",
+"city": "canberra",
+"lat": -35.28127,
+"lng": 149.12916
+},
+"801051054": {
+"name": "Dickson",
+"city": "canberra",
+"lat": -35.25281,
+"lng": 149.14174
+},
+"801051055": {
+"name": "Downer",
+"city": "canberra",
+"lat": -35.24395,
+"lng": 149.14354
+},
+"801051056": {
+"name": "Hackett",
+"city": "canberra",
+"lat": -35.24948,
+"lng": 149.16352
+},
+"801051057": {
+"name": "Lyneham",
+"city": "canberra",
+"lat": -35.23979,
+"lng": 149.13074
+},
+"801051058": {
+"name": "O'Connor (ACT)",
+"city": "canberra",
+"lat": -35.25644,
+"lng": 149.11248
+},
+"801051060": {
+"name": "Turner",
+"city": "canberra",
+"lat": -35.26883,
+"lng": 149.12466
+},
+"801051061": {
+"name": "Watson",
+"city": "canberra",
+"lat": -35.23474,
+"lng": 149.15944
+},
+"801051123": {
+"name": "Black Mountain",
+"city": "canberra",
+"lat": -35.27465,
+"lng": 149.09616
+},
+"801051124": {
+"name": "Campbell",
+"city": "canberra",
+"lat": -35.28618,
+"lng": 149.15281
+},
+"801051125": {
+"name": "Duntroon",
+"city": "canberra",
+"lat": -35.29809,
+"lng": 149.16521
+},
+"801051126": {
+"name": "Parkes (ACT) - North",
+"city": "canberra",
+"lat": -35.29329,
+"lng": 149.13982
+},
+"801051127": {
+"name": "Reid",
+"city": "canberra",
+"lat": -35.28245,
+"lng": 149.14107
+},
+"801051128": {
+"name": "Russell",
+"city": "canberra",
+"lat": -35.29798,
+"lng": 149.15021
+}
+}
+}
